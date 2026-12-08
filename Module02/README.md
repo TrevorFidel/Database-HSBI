@@ -18,14 +18,15 @@ By completing this module, I aimed to demonstrate that I could:
 
 Throughout this module, I completed five practical tasks involving database modelling, schema auditing, integrity checks and application-level data contracts.
 
-| Task                                  | What I worked on                                                                             | Evidence                                                                      |
-| ------------------------------------- | -------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| 1 — Schema investigation              | Studied the existing database structure and documented my findings.                          | [study-log.md](Module02/study-log.md) |
-| 2 — ER/EER modelling and audit        | Reconstructed relationships and investigated schema integrity defects.                       | [er-audit.md](Module02/er-audit.md)                     |
-| 3 — Keys and relationships            | Explored modelling examples, entity relationships and key design choices.                    | [er-examples.md](Module02/er-examples.md)               |
-| 4 — Schema visualisation              | Practised representing database structures and relationships using Mermaid diagrams.         | [mermaid-lab.md](Module02/mermaid-lab.md)               |
-| 5 — Data contracts and business rules | Documented application-level requirements and business rules that the schema should enforce. | [[study-log.md](Module02/study-log.md)] |
+## My Work and Evidence
 
+| Task | What I worked on | Evidence |
+|---|---|---|
+| 1 — Schema investigation | Studied the existing database structure, researched ER/EER concepts and documented my findings. | [Study log](study-log.md) |
+| 2 — ER/EER modelling and audit | Reconstructed the database relationships and investigated schema integrity defects. | [ER audit](er-audit.md) |
+| 3 — Keys and relationships | Explored entity relationships, cardinality, keys and modelling choices through practical examples. | [ER examples](er-examples.md) |
+| 4 — Schema visualisation | Practised representing database structures and relationships using Mermaid diagrams. | [Mermaid lab](mermaid-lab.md) |
+| 5 — Data contracts and business rules | Developed a Pydantic and SQLAlchemy data contract and documented schema constraints and business rules. | [Data contract](contract.py) |
 ## Key Takeaways
 
 This module helped me understand that an existing database schema does not always tell the whole story.
