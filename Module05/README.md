@@ -16,8 +16,6 @@ By completing this module, I aimed to demonstrate that I could:
 
 ## My Work and Evidence
 
-Throughout this module, I worked through practical exercises involving functional dependencies, normalization, denormalization and performance measurement.
-
 | Task | What I worked on | Evidence |
 |---|---|---|
 | 1 — Functional dependencies | Identified functional dependencies and the candidate key for the original relation. | [Normalization notes](normalization-notes.md) · [Unique-count results](pictures/unique-count-result.png) |

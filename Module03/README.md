@@ -16,8 +16,6 @@ By completing this module, I aimed to demonstrate that I could:
 
 ## My Work and Evidence
 
-Throughout this module, I completed practical exercises that helped me develop my SQL querying, performance analysis and database security skills.
-
 | Task | What I worked on | Evidence |
 |---|---|---|
 | 1 — Complex SQL queries | Practised joins, aggregations, subqueries, filtering and window functions. | [SQL notes](sql-notes.md) · [Actual query results](pictures/actual-query-results.png) |
