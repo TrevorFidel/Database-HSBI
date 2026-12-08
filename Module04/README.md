@@ -16,15 +16,12 @@ By completing this module, I aimed to demonstrate that I could:
 
 ## My Work and Evidence
 
-Throughout this module, I completed practical exercises covering database constraints, data ingestion, triggers and access control.
-
 | Task | What I worked on | Evidence |
 |---|---|---|
-| 1 — Constraints and generated columns | Used constraints and `STRICT` tables to enforce data integrity, and explored generated columns. | [Module04/integrity-notes.md] |
-| 2 — UPSERT and CSV ingestion | Used Python, `executemany()` and `ON CONFLICT` to import CSV data safely and support repeatable ingestion. | [Module04/ingest.py] |
-| 3 — Triggers and auditing | Created triggers to enforce rules and maintain audit records, then compared their performance. | [Module04/integrity-notes.md] |
-| 4 — Access control | Explored views, file permissions and read-only connections to control database access. | [Module04/integrity-notes.md] |
-
+| 1 — Constraints and generated columns | Used constraints and `STRICT` tables to enforce data integrity, and explored generated columns. | [Integrity notes](integrity-notes.md) · [Domain constraint](pictures/domain_constraint.png) · [Unique constraint](pictures/unique_constraint.png) |
+| 2 — UPSERT and CSV ingestion | Used Python, `executemany()` and `ON CONFLICT` to import CSV data safely and support repeatable ingestion. | [Ingest script](ingest.py) · [Ingestion results](pictures/ingest_py_results.png) · [Python ingestion screenshot](pictures/python_ingest_script.png) |
+| 3 — Triggers and auditing | Created triggers to enforce rules and maintain audit records, then compared their performance. | [Integrity notes](integrity-notes.md) · [Trigger DDL](pictures/trigger_ddl.png) · [Audit trigger results](pictures/audit_triger_results.png) |
+| 4 — Access control | Explored views, file permissions and read-only connections to control database access. | [Integrity notes](integrity-notes.md) · [Read-only mode](pictures/mode_ro.png) |
 ## Key Takeaways
 
 This module helped me understand that data integrity should be enforced as close to the data as possible.

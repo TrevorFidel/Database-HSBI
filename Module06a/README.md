@@ -12,16 +12,15 @@ This module explores the difference between operational and analytical database 
 
 ## My Work and Evidence
 
-| Task | Evidence | Description |
+| Task | What I worked on | Evidence |
 |---|---|---|
-| Build historical dataset | `prepare.py` | Created a SQLite history database containing 2 million rows. |
-| Export to Parquet | `export_parquet.py` | Exported the historical dataset and verified the row count. |
-| Performance comparison | `benchmark.py` | Compared SQLite and DuckDB using seven interleaved runs. |
-| Query plan analysis | `explain_plan.py`, `explain-output.txt` | Examined DuckDB operators and their execution times. |
-| OLTP vs OLAP boundary | `boundary.py` | Compared individual inserts and lookups, including SQLite batch inserts. |
-| Decision memo | `memo-to-lea-and-yasmin.md` | Recommended which workloads should remain in SQLite and move to DuckDB. |
-| Compression comparison | `report_zstd.parquet`, `duckdb-notes.md` | Compared original and Zstandard Parquet file sizes. |
-
+| Build historical dataset | Created a SQLite history database containing 2 million rows. | [Preparation script](prepare.py) · [Preparation results](pictures/prepare-py-results.png) |
+| Export to Parquet | Exported the historical dataset and verified the row count. | [Export script](export_parquet.py) · [DuckDB notes](duckdb-notes.md) |
+| Performance comparison | Compared SQLite and DuckDB using seven interleaved runs. | [Benchmark script](benchmark.py) · [Median benchmark results](pictures/benchmark_median_results.png) |
+| Query plan analysis | Examined DuckDB operators and their execution times. | [Explain plan script](explain_plan.py) · [Explain output](explain-output.txt) · [DuckDB explain screenshot](pictures/duckdb_explain_output.png) |
+| OLTP vs OLAP boundary | Compared individual inserts and lookups, including SQLite batch inserts. | [Boundary script](boundary.py) · [Boundary test results](pictures/boundary_results.png) |
+| Decision memo | Recommended which workloads should remain in SQLite and move to DuckDB. | [Decision memo](memo-to-lea-and-yasmin.md) |
+| Compression comparison | Compared original and Zstandard Parquet file sizes. | [DuckDB notes](duckdb-notes.md) · [Storage performance evidence](pictures/storage_perfomance_evidence.png) |
 ## Key Results
 
 - The analytical query returned matching results in SQLite and DuckDB.

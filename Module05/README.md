@@ -20,15 +20,14 @@ Throughout this module, I worked through practical exercises involving functiona
 
 | Task | What I worked on | Evidence |
 |---|---|---|
-| 1 — Functional dependencies | Identified functional dependencies and the candidate key for the original relation. | [Module05/normalization-notes.md] |
-| 2 — Normalization | Investigated data anomalies and transformed the original relation into a normalized design. | [Module05/normalization-notes.md] |
-| 3 — Database implementation | Built normalized and denormalized tables and checked their data integrity. | [Module05/normalization.db] |
-| 4 — Query performance | Compared report query performance across the normalized and denormalized designs. | [Module05/normalize.db] |
-| 5 — Write cost and storage | Measured the impact of updates and compared database storage requirements. | [Module05/normalization-notes.md] |
-| 6 — Design recommendation | Prepared a recommendation explaining which schema design best suited the workload. | [Module05/normalization-notes.md] |
-| 7 — Further exploration | Recorded additional questions and ideas for further investigation. | [Module05/normalization-notes.md] |
-| Optional — DuckDB | Loaded the CSV data into DuckDB and explored query execution in another database engine. | [Module05/dashboard.duckdb] |
-
+| 1 — Functional dependencies | Identified functional dependencies and the candidate key for the original relation. | [Normalization notes](normalization-notes.md) · [Unique-count results](pictures/unique-count-result.png) |
+| 2 — Normalization | Investigated data anomalies and transformed the original relation into a normalized design. | [Normalization notes](normalization-notes.md) · [Insert anomaly](pictures/anomal-insert.png) · [Update anomaly](pictures/anomal_update.png) · [Delete anomaly](pictures/delete-anomaly.png) |
+| 3 — Database implementation | Built normalized and denormalized tables and checked their data integrity. | [Normalization notes](normalization-notes.md) · [Database results](pictures/normalisation.db%20results.png) |
+| 4 — Query performance | Compared report query performance across the normalized and denormalized designs. | [Normalization notes](normalization-notes.md) · [DuckDB results](pictures/duckdb-results.png) |
+| 5 — Write cost and storage | Measured the impact of updates and compared database storage requirements. | [Normalization notes](normalization-notes.md) · [Write and storage results](pictures/write-storage-results.png) |
+| 6 — Design recommendation | Prepared a recommendation explaining which schema design best suited the workload. | [Normalization notes](normalization-notes.md) · [Race test results](pictures/raceit-results.png) |
+| 7 — Further exploration | Recorded additional questions and ideas for further investigation. | [Normalization notes](normalization-notes.md) |
+| Optional — DuckDB | Loaded the CSV data into DuckDB and explored query execution in another database engine. | [CSV dataset](report_jobpart.csv) · [DuckDB results](pictures/duckdb-results.png) |
 ## Key Takeaways
 
 This module helped me understand that database normalization is not simply about reducing duplication. It is also about improving consistency and preventing data anomalies.

@@ -20,12 +20,11 @@ Throughout this module, I completed practical exercises that helped me develop m
 
 | Task | What I worked on | Evidence |
 |---|---|---|
-| 1 — Complex SQL queries | Practised joins, aggregations, subqueries, filtering and window functions. | [Module03/sql-notes.md] |
-| 2 — Query execution plans | Investigated how SQLite executes queries using `EXPLAIN QUERY PLAN`. | [Module03/pictures/query-plan-run-results.png] |
-| 3 — Index performance | Compared query performance with and without indexes and examined index selection by the query planner. | [Module03/pictures/index-benchmark-sqlnotes.png] |
-| 4 — AI-generated SQL | Used AI-generated queries and checked their correctness, performance and edge cases. | [Module03/sql-notes.md] |
-| 5 — SQL injection | Explored SQL injection through string concatenation and applied bound parameters as a safer approach. | [Module03/sql-notes.md] |
-
+| 1 — Complex SQL queries | Practised joins, aggregations, subqueries, filtering and window functions. | [SQL notes](sql-notes.md) · [Actual query results](pictures/actual-query-results.png) |
+| 2 — Query execution plans | Investigated how SQLite executes queries using `EXPLAIN QUERY PLAN`. | [Query plan results](pictures/query-plan-run-results.png) · [SQLite version comparison](pictures/sqliteversion-query-plan-comparison.png) |
+| 3 — Index performance | Compared query performance with and without indexes and examined index selection by the query planner. | [Index benchmark](pictures/index-benchmark-sqlnotes.png) · [Date index results](pictures/date-index-result.png) |
+| 4 — AI-generated SQL | Used AI-generated queries and checked their correctness, performance and edge cases. | [SQL notes](sql-notes.md) · [Query justification](pictures/actual-query-justification.png) |
+| 5 — SQL injection | Explored SQL injection through string concatenation and applied bound parameters as a safer approach. | [SQL notes](sql-notes.md) · [Injection script](injection_demo.py) · [Injection output](pictures/injection-demo-py-output.png) |
 ## Key Takeaways
 
 This module helped me understand that writing a working SQL query is only part of database development.

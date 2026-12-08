@@ -13,13 +13,13 @@ This module explores how different database engines and storage approaches suppo
 
 ## My Work and Evidence
 
-| Task | Evidence | Description |
+| Task | What I worked on | Evidence |
 |---|---|---|
-| Local vs remote database boundary | results observations | Examine shared PostgreSQL access, concurrent updates and server availability. |
-| JSON metadata storage | `json_bench.py`, `polyglot-notes.md` | Explore JSON storage, JSON queries and expression-index behaviour in SQLite. |
-| Database decision record | `decision-record.md` | Assign database engines to workloads and explain the reasons and trade-offs. |
-| Key-value benchmark | `kv_compare.py` | Compared Shelve and SQLite using 20,000 writes and 20,000 lookups. |
-| Final project ticket | `project-ticket.md` | Define the intended project problem, user, first database query and data source. |
+| Local vs remote database boundary | Examined shared PostgreSQL access, concurrent updates and server availability. | [Polyglot notes](polyglot-notes.md) |
+| JSON metadata storage | Explored JSON storage, JSON queries and expression-index behaviour in SQLite. | [JSON benchmark script](json_bench.py) · [Polyglot notes](polyglot-notes.md) · [JSON benchmark results](pictures/json_bench_output.png) |
+| Database decision record | Assigned database engines to workloads and explained the reasons and trade-offs. | [Decision record](decision-record.md) |
+| Key-value benchmark | Compared Shelve and SQLite using 20,000 writes and 20,000 lookups. | [Key-value comparison script](kv_compare.py) · [Benchmark results](pictures/kv-compare-results.png) |
+| Final project ticket | Defined the intended project problem, user, first database query and data source. | [Project ticket](project-ticket.md) |
 
 ## Key Results
 
