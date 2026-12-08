@@ -18,13 +18,13 @@ By completing this module, I aimed to demonstrate that I could:
 
 Throughout this module, I completed five practical tasks involving database modelling, schema auditing, integrity checks and application-level data contracts.
 
-| Task | What I worked on | Evidence |
-|---|---|---|
-| 1 — Schema investigation | Studied the existing database structure and documented my findings. | [study-log.md] |
-| 2 — ER/EER modelling and audit | Reconstructed relationships and investigated schema integrity defects. | [er-audit.md] |
-| 3 — Keys and relationships | Explored modelling examples, entity relationships and key design choices. | [er-examples.md] |
-| 4 — Schema visualisation | Practised representing database structures and relationships using Mermaid diagrams. | [mermaid-lab.md] |
-| 5 — Data contracts and business rules | Documented application-level requirements and business rules that the schema should enforce. | [Module02/study-log.md] |
+| Task                                  | What I worked on                                                                             | Evidence                                                                      |
+| ------------------------------------- | -------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| 1 — Schema investigation              | Studied the existing database structure and documented my findings.                          | [study-log.md](Module02/study-log.md) |
+| 2 — ER/EER modelling and audit        | Reconstructed relationships and investigated schema integrity defects.                       | [er-audit.md](Module02/er-audit.md)                     |
+| 3 — Keys and relationships            | Explored modelling examples, entity relationships and key design choices.                    | [er-examples.md](Module02/er-examples.md)               |
+| 4 — Schema visualisation              | Practised representing database structures and relationships using Mermaid diagrams.         | [mermaid-lab.md](Module02/mermaid-lab.md)               |
+| 5 — Data contracts and business rules | Documented application-level requirements and business rules that the schema should enforce. | [study-log.md](Module02/study-log.md) |
 
 ## Key Takeaways
 
