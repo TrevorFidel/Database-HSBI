@@ -7,7 +7,7 @@ Different database engines suit different workloads. SQLite is useful for operat
 Comparing Shelve and SQLite was useful. SQLite was much faster for writes, while Shelve performed faster for individual lookups.
 
 ## What was difficult?
-Understanding why an expression index works with `json_extract()` but not with the alternative `->>` expression required careful comparison of the query plans.
+Understanding why an expression index works with json_extract() but not with the alternative ->> expression required careful comparison of the query plans.
 
 ## Exploration and show stoppers
 I explored JSON storage, expression indexes, and key-value access patterns. The benchmark showed that performance depends on the operation being measured.

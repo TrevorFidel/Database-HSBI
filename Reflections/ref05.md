@@ -14,11 +14,11 @@ Understanding functional dependencies and choosing the candidate key was challen
 
 ## Exploration and show stoppers
 
-I explored SQLite query plans, indexes, storage measurements with `dbstat`, and DuckDB performance. The CSV import initially failed because of its encoding, but specifying Latin-1 allowed the import to complete successfully. The DuckDB dashboard query took 4.670 ms in my measured run.
+I explored SQLite query plans, indexes, storage measurements with dbstat, and DuckDB performance. The CSV import initially failed because of its encoding, but specifying Latin-1 allowed the import to complete successfully. The DuckDB dashboard query took 4.670 ms in my measured run.
 
 ## Interaction with peers and instructors
 
-I collected five curiosities from the module, including the `CROSS JOIN`, text-based price storage, `dbstat` measurements, the reporting-table query plan, and the use of `DISTINCT`. I also helped Felix get back on track when he was stuck with the module. This gave me an opportunity to support a fellow student and share what I had learned.
+I collected five curiosities from the module, including the CROSS JOIN, text-based price storage, dbstat measurements, the reporting-table query plan, and the use of DISTINCT. I also helped Felix get back on track when he was stuck with the module. This gave me an opportunity to support a fellow student and share what I had learned.
 
 ## How did you verify AI suggestions?
 
