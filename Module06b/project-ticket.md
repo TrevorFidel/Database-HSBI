@@ -1,5 +1,3 @@
-# Module 06b — Final Project Ticket
+## Zimscout Project
 
- ##### to be completed.
-
-My project focuses on **[person or user role]**, who needs to solve **[specific problem or make a decision]**. The database should answer the question: **[first query the system must answer]**. The required data will come from **[existing data source]**; if the data is not available, I will generate a reproducible dataset using **[planned method]**.
+A football scout in Zimbabwe needs to identify promising strikers without attending every match. The database will help decide which players to shortlist by answering: **Which strikers have the highest goals per 90 minutes in a given season?** Due to limited available statistics, we will use Python scripts with a fixed random seed to generate reproducible synthetic data covering 120 players, six clubs, 60 matches and two seasons.
