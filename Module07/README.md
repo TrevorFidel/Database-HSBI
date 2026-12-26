@@ -1,6 +1,6 @@
 # Module 7 – Final Project: ZimScout
 
-[Team repository](https://github.com/tmuswere/zimfootball-data) · [My integrity implementation](https://github.com/tmuswere/zimfootball-data/blob/main/sql/03_integrity.sql) · [Evidence](docs/evidence.md) · [Reflection 7](../Reflections/ref07.md)
+[Team repository](https://github.com/tmuswere/zimfootball-data) · [My integrity implementation](https://github.com/tmuswere/zimfootball-data/blob/main/sql/03_integrity.sql) · [Reflection 7](../Reflections/ref07.md)
 
 ## The story and project idea
 
@@ -185,4 +185,4 @@ My contribution helped maintain the consistency of player registrations, appeara
 
 For the final presentation, my focus is explaining the integrity rules, demonstrating how invalid records are rejected and discussing the challenges of adapting the triggers to the shared database schema.
 
-[Module 7 handout](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-databases-10d/modules/07-final-project-studio.md) · [Portfolio home](../README.md)
+[Module 7 handout](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-databases-10d/modules/07-final-project-studio.md) · [Portfolio home](README.md)
