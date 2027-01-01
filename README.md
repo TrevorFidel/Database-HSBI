@@ -32,6 +32,7 @@ The integrated project passed 83 automated tests, including 13 integrity tests.
 | Integrity implementation | [SQL triggers](https://github.com/tmuswere/zimfootball-data/blob/main/sql/03_integrity.sql) · [Integrity tests](https://github.com/tmuswere/zimfootball-data/blob/main/tests/test_integrity.py) |
 | Team repository | [ZimScout](https://github.com/tmuswere/zimfootball-data) |
 
+
 ## Course Modules and Navigation
 
 | Module | Topic | Portfolio | Reflection |
@@ -44,6 +45,7 @@ The integrated project passed 83 automated tests, including 13 integrity tests.
 | 06a | The Analytical Engine — DuckDB | [Module 06a](Module06a/README.md) | [Reflection 06a](Reflections/ref06a.md) |
 | 06b | Polyglot Persistence & the Decision | [Module 06b](Module06b/README.md) | [Reflection 06b](Reflections/ref06b.md) |
 | 07 | Final Project — ZimScout | [Module 07](Module07/README.md) | [Reflection 07](Reflections/ref07.md) |
+| 08 | Database Fair — Project Presentations and Reflection | — | [Reflection 08](Reflections/ref08fair.md) |
 
 ## Additional Resources
 

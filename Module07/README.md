@@ -185,4 +185,9 @@ My contribution helped maintain the consistency of player registrations, appeara
 
 For the final presentation, my focus is explaining the integrity rules, demonstrating how invalid records are rejected and discussing the challenges of adapting the triggers to the shared database schema.
 
+## Reflection on Database Fair
+
+Here is what I observed and noted for the Database Fair held on the 17th December 2026.
+[Database-Fair-Reflection](../Reflections/ref08fair.md)
+
 [Module 7 handout](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-databases-10d/modules/07-final-project-studio.md) · [Portfolio home](README.md)
